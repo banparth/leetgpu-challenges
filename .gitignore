@@ -69,3 +69,5 @@ env/
 **/*.pyc
 **/*.pyo
 **/*.pyd
+
+.venv/
